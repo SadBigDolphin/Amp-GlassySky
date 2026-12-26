@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "plugin": "Amp-Glassy Sky",
+  "version": "0.1.1",
+  "kind": "effect",
+  "parameters": [
+    {
+      "id": "input",
+      "name": "Input Trim",
+      "description": "Adjust level before the amplifier.",
+      "type": "float",
+      "default": 0.0,
+      "min": -24.0,
+      "max": 24.0,
+      "step": 0.1,
+      "skew": 1,
+      "unit": "dB"
+    },
+    {
+      "id": "sensitivity",
+      "name": "Input Sensitivity",
+      "description": "Low attenuates hot pedal outputs by 10 dB.",
+      "type": "choice",
+      "default": 0.0,
+      "choices": [
+        "High",
+        "Low"
+      ]
+    },
+    {
+      "id": "bright",
+      "name": "Bright",
+      "description": "Lift pick harmonics, strongest at lower volume settings.",
+      "type": "bool",
+      "default": false
+    },
+    {
+      "id": "volume",
+      "name": "Volume",
+      "description": "Drive the power section. Zero silences the input to the spring.",
+      "type": "float",
+      "default": 5.0,
+      "min": 0.0,
+      "max": 10.0,
+      "step": 0.01,
+      "skew": 1,
+      "unit": ""
+    },
+    {
+      "id": "treble",
+      "name": "Treble",
+      "description": "Control upper mids and string sparkle.",
+      "type": "float",
+      "default": 5.0,
+      "min": 0.0,
+      "max": 10.0,
+      "step": 0.01,
+      "skew": 1,
+      "unit": ""
+    },
+    {
+      "id": "middle",
+      "name": "Middle",
+      "description": "Adjust chord body and the depth of the mid scoop.",
+      "type": "float",
+      "default": 5.0,
+      "min": 0.0,
+      "max": 10.0,
+      "step": 0.01,
+      "skew": 1,
+      "unit": ""
+    },
+    {
+      "id": "bass",
+      "name": "Bass",
+      "description": "Adjust low string weight.",
+      "type": "float",
+      "default": 5.0,
+      "min": 0.0,
+      "max": 10.0,
+      "step": 0.01,
+      "skew": 1,
+      "unit": ""
+    },
+    {
+      "id": "spring",
+      "name": "Spring Reverb",
+      "description": "Blend in the dispersive spring return. Zero is dry.",
+      "type": "float",
+      "default": 0.0,
+      "min": 0.0,
+      "max": 10.0,
+      "step": 0.01,
+      "skew": 1,
+      "unit": ""
+    },
+    {
+      "id": "modulation",
+      "name": "Modulation",
+      "description": "Chorus has fixed speed and depth. Vibrato uses both knobs.",
+      "type": "choice",
+      "default": 0.0,
+      "choices": [
+        "Off",
+        "Chorus",
+        "Vibrato"
+      ]
+    },
+    {
+      "id": "speed",
+      "name": "Vibrato Speed",
+      "description": "Vibrato rate in cycles per second.",
+      "type": "float",
+      "default": 4.0,
+      "min": 0.5,
+      "max": 10.0,
+      "step": 0.01,
+      "skew": 1,
+      "unit": "Hz"
+    },
+    {
+      "id": "depth",
+      "name": "Vibrato Depth",
+      "description": "Increase the pitch excursion in Vibrato mode.",
+      "type": "float",
+      "default": 4.0,
+      "min": 0.0,
+      "max": 10.0,
+      "step": 0.01,
+      "skew": 1,
+      "unit": ""
+    },
+    {
+      "id": "cabinet",
+      "name": "Cabinet",
+      "description": "User IR replaces the speaker and microphones. Direct skips both.",
+      "type": "choice",
+      "default": 0.0,
+      "choices": [
+        "Open 2x12",
+        "User IR",
+        "Direct"
+      ]
+    },
+    {
+      "id": "micA",
+      "name": "Mic A",
+      "description": "Choose the microphone frequency response.",
+      "type": "choice",
+      "default": 0.0,
+      "choices": [
+        "D57",
+        "D421",
+        "R121",
+        "C414"
+      ]
+    },
+    {
+      "id": "micB",
+      "name": "Mic B",
+      "description": "Choose the microphone frequency response.",
+      "type": "choice",
+      "default": 2.0,
+      "choices": [
+        "D57",
+        "D421",
+        "R121",
+        "C414"
+      ]
+    },
+    {
+      "id": "positionA",
+      "name": "Position A",
+      "description": "Move from bright centre to soft rim.",
+      "type": "float",
+      "default": 32.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.1,
+      "skew": 1,
+      "unit": "%"
+    },
+    {
+      "id": "positionB",
+      "name": "Position B",
+      "description": "Move from bright centre to soft rim.",
+      "type": "float",
+      "default": 54.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.1,
+      "skew": 1,
+      "unit": "%"
+    },
+    {
+      "id": "distanceA",
+      "name": "Distance A",
+      "description": "Change proximity and relative acoustic delay.",
+      "type": "float",
+      "default": 5.0,
+      "min": 0.0,
+      "max": 40.0,
+      "step": 0.1,
+      "skew": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "distanceB",
+      "name": "Distance B",
+      "description": "Change proximity and relative acoustic delay.",
+      "type": "float",
+      "default": 6.0,
+      "min": 0.0,
+      "max": 40.0,
+      "step": 0.1,
+      "skew": 1,
+      "unit": "cm"
+    },
+    {
+      "id": "invertB",
+      "name": "Invert B",
+      "description": "Reverse the polarity of the second microphone.",
+      "type": "bool",
+      "default": false
+    },
+    {
+      "id": "blend",
+      "name": "Mic Blend",
+      "description": "Crossfade from microphone A to B.",
+      "type": "float",
+      "default": 35.0,
+      "min": 0.0,
+      "max": 100.0,
+      "step": 0.1,
+      "skew": 1,
+      "unit": "%"
+    },
+    {
+      "id": "oversampling",
+      "name": "Oversampling",
+      "description": "Oversample both amplifier stages. Delay remains constant.",
+      "type": "choice",
+      "default": 0.0,
+      "choices": [
+        "Off",
+        "2x",
+        "4x",
+        "8x"
+      ]
+    },
+    {
+      "id": "output",
+      "name": "Output Trim",
+      "description": "Set final level without driving the amplifier.",
+      "type": "float",
+      "default": 0.0,
+      "min": -24.0,
+      "max": 24.0,
+      "step": 0.1,
+      "skew": 1,
+      "unit": "dB"
+    },
+    {
+      "id": "bypass",
+      "name": "Bypass",
+      "description": "Pass the latency-aligned dry input.",
+      "type": "bool",
+      "default": false
+    }
+  ]
+}
