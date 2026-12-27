@@ -4,6 +4,10 @@ Melancholy Dolphin · 0.1.1 · Windows x64 · VST3 / Standalone
 
 A high-headroom stereo clean guitar amp for shoegaze, blackgaze, dream pop and post-rock. Stack your favourite pedals in front, use the built-in open-back 2×12 or load a custom cabinet IR.
 
+**[下载 Windows x64 发行包（v0.1.1，21.7 MiB）](https://github.com/SadBigDolphin/Amp-GlassySky/releases/download/v0.1.1/Amp-Glassy-Sky-0.1.1-Windows-x64.zip)** · [版本说明与校验值](https://github.com/SadBigDolphin/Amp-GlassySky/releases/tag/v0.1.1)
+
+包含 VST3、独立版、30 秒试听、界面截图、参数清单和中文使用说明。
+
 ![Amp-Glassy Sky 主面板](docs/GlassySky.png)
 
 [查看双麦克风面板](docs/Cabinet.png) · [宿主参数清单](effect_plugins/GlassySky/parameters.json) · [从源码构建](#build)
